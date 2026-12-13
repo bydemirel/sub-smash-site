@@ -1,0 +1,75 @@
+/* Sub Smash destek ve gizlilik sayfaları. Renkler lib/core/theme.dart › AppColors. */
+:root {
+  --deep: #03161d;
+  --panel: #08303a;
+  --foam: #e3f6f2;
+  --mute: #8fb8bd;
+  --sun: #ffc36b;
+  --coral: #ff5a36;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--deep); }
+
+body {
+  margin: 0;
+  color: var(--foam);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: linear-gradient(180deg, #0b4450 0, var(--deep) 520px) no-repeat;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 40px 22px 64px;
+}
+
+header { text-align: center; margin-bottom: 28px; }
+header a { display: inline-block; }
+.emblem { width: 132px; height: 132px; }
+.wordmark { display: block; width: min(420px, 100%); height: auto; margin: 14px auto 0; }
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 22px 0 8px;
+}
+nav a {
+  color: var(--foam);
+  text-decoration: none;
+  background: var(--panel);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 15px;
+}
+nav a[aria-current="page"] { background: var(--coral); }
+
+section {
+  background: rgba(8, 48, 58, .85);
+  border-radius: 18px;
+  padding: 22px 24px;
+  margin: 18px 0;
+}
+
+h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; }
+h2 { font-size: 19px; color: var(--sun); margin: 22px 0 6px; }
+h1 + p.meta { margin-top: 0; }
+p.meta { color: var(--mute); font-size: 14px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+a { color: var(--sun); }
+strong { color: #fff; }
+
+.lang-switch { text-align: center; color: var(--mute); font-size: 14px; }
+.lang-switch a { color: var(--mute); }
+
+footer {
+  text-align: center;
+  color: var(--mute);
+  font-size: 13px;
+  margin-top: 36px;
+}
