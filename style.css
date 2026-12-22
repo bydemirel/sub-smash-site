@@ -27,7 +27,7 @@ main {
 
 header { text-align: center; margin-bottom: 28px; }
 header a { display: inline-block; }
-.emblem { width: 132px; height: 132px; }
+.emblem { width: 140px; height: 140px; image-rendering: pixelated; }
 .wordmark { display: block; width: min(420px, 100%); height: auto; margin: 14px auto 0; }
 
 nav {
